@@ -1,0 +1,57 @@
+/* משרד טיקטין – עיצוב אחיד לכל האפליקציות, לפי אפליקציה 2.2.
+   הכול תחת html.tk: אם ui.js לא נטען, האפליקציה נשארת בעיצוב המקורי שלה. */
+html.tk{--tk:#b8232f;--tkd:#97192a;--tks:#fbeceb;
+ --red:#b8232f;--red2:#97192a;--tred:#b8232f;--brand:#b8232f;--brand-soft:#fbeceb;--accent:#b8232f;--accent-2:#97192a;--accent-soft:#fbeceb;
+ --ink:#1e2226;--text:#1e2226;--muted:#5f656d;--mut:#5f656d;--ink-2:#4a5058;--ink-3:#6a7078;--line:#dedbd8;--line-2:#ebe9e7;--bg:#f3f2f1;--paper:#f3f2f1;--surface-2:#f8f7f6}
+@media screen{
+html.tk,html.tk body{overflow-x:clip!important;overflow-y:visible!important;background:#f3f2f1!important;zoom:1!important}
+html.tk body{margin:0!important;padding-inline:0!important;padding-top:0!important;font-family:"Segoe UI",Arial,"Noto Sans Hebrew",sans-serif!important;color:#1e2226}
+/* כותרת קבועה – לא נגללת ולא משתנה עם גודל הטופס */
+#tkBar{position:sticky;top:0;z-index:40;display:block}
+/* גודל הטופס */
+html.tk:not(.pdfmode) .tkz{zoom:var(--tkz,1)!important}
+html.tk.tk .form,html.tk.tk .tkz .export,html.tk.tk .tkz .toolbar,html.tk.tk .tkz .wrap,html.tk.tk .strip .in{zoom:1!important}
+/* החלקים של הכותרת הישנה שעברו לכותרת הקבועה */
+html.tk .tktop>header,html.tk .iso-hide,html.tk header.tk-off,html.tk .zoombox,html.tk .zoomctl,html.tk .fz,html.tk header .ver,html.tk header .version-line,html.tk header .app-version,html.tk header h1,html.tk header .logo,html.tk header .hlogo,html.tk header .htitle,html.tk header .brand>p{display:none!important}
+/* סרגל הכפתורים – קבוע מתחת לכותרת */
+html.tk .toolbar,html.tk .ribbon,html.tk .tk-tools{display:flex!important;flex-wrap:wrap!important;align-items:center;gap:6px 8px!important;padding:8px 16px!important;background:#fff;border:0!important;border-bottom:1px solid #dedbd8!important;box-shadow:none}
+html.tk .tk-stick{position:sticky!important;top:var(--tkt,0px)!important;z-index:30!important}
+html.tk .tktop{border:0!important}
+/* כפתורים – אדום */
+html.tk .btn,html.tk .rb,html.tk button:not(.x,.clr,.clr-x,.tt-clear-btn,.field-clear-btn,.del,.ov-x,.tab,.chip,.pk,.help,.helpbtn,.whybtn,.ibtn,.share-close,.mi,.t,.plan-view,.back,[role=tab]){background:#b8232f!important;border-color:#b8232f!important;color:#fff!important}
+html.tk .btn:hover:not(:disabled),html.tk .rb:hover:not(:disabled),html.tk button:not(.x,.clr,.clr-x,.tt-clear-btn,.field-clear-btn,.del,.ov-x,.tab,.chip,.pk,.help,.helpbtn,.whybtn,.ibtn,.share-close,.mi,.t,.plan-view,.back,[role=tab]):hover:not(:disabled){background:#97192a!important;border-color:#97192a!important}
+html.tk .btn small,html.tk .rb small{color:#fff!important}
+html.tk button:disabled,html.tk .btn:disabled{opacity:.45}
+html.tk .btn svg,html.tk .rb svg{stroke:#fff!important}
+html.tk .rb{flex-direction:row!important;align-items:center!important;justify-content:center!important;height:38px!important;min-height:0!important;width:auto!important;min-width:0!important;max-width:none!important;gap:6px!important;padding:0 11px!important;border-radius:8px!important;font-size:13.5px!important;font-weight:600}
+html.tk .rb{flex:0 0 auto!important}
+html.tk .rb svg{width:18px!important;height:18px!important}
+html.tk .rb span{white-space:nowrap!important;max-width:none!important}
+html.tk .ribbon .rg{display:contents!important}
+html.tk .toolbar .btn{display:inline-flex!important;align-items:center!important}
+html.tk .toolbar .btn,html.tk .tk-tools .btn,html.tk .tk-tools button:not(.clr,.x,.field-clear-btn){height:38px;border-radius:8px;font-size:14px;font-weight:600;padding:0 13px}
+html.tk :is(.del,.ov-x):not(:disabled){background:#fff!important;color:#b8232f!important;border-color:#e3b9bd!important}
+html.tk :is(.helpbtn,.whybtn,.ibtn,button.help){background:#fff!important;color:#b8232f!important;border-color:#e3b9bd!important}
+/* תפריט נפתח */
+html.tk .tkmenu .rb{justify-content:flex-start!important;width:100%!important;background:#fff!important;color:#1e2226!important;border-color:transparent!important}
+html.tk .tkmenu .rb svg{stroke:#b8232f!important}
+html.tk .tkmenu .rb:hover{background:#fbeceb!important}
+/* בחירה בין אפשרויות: הנבחר אדום מלא, השאר לבן */
+html.tk :is(.seg,.catseg,nav.tabs) button:not(.on),html.tk .tab:not(.on){background:#fff!important;color:#1e2226!important;border-color:#d3bdbf!important}
+html.tk :is(.seg,.catseg,nav.tabs) button.on,html.tk .tab.on{background:#b8232f!important;color:#fff!important;border-color:#b8232f!important;box-shadow:none!important}
+html.tk :is(.seg,.catseg,nav.tabs) button.on :is(small,b,span),html.tk .tab.on small{color:#fff!important}
+html.tk .seg label:has(input:checked){background:#b8232f!important;border-color:#b8232f!important;color:#fff!important}
+html.tk .seg label:has(input:checked) :is(small,span,b){color:#fff!important}
+html.tk .form .seg label:has(input:checked){background:none!important;border-color:transparent!important}
+html.tk .chip.hot,html.tk .chip.go{border-color:#b8232f!important;background:#b8232f!important;color:#fff!important}
+html.tk .chip.hot b,html.tk .chip.go b{color:#fff!important}
+html.tk :is(input,select){accent-color:#b8232f}
+html.tk .card h2,html.tk .sec>h2{color:#1e2226}
+/* גלילה: טבלאות לא "תופסות" את הגלגלת */
+html.tk .tblwrap{max-height:none!important;overflow-y:visible!important;overflow-x:auto!important}
+html.tk .preview-col .export{position:static!important}
+}
+@media screen and (max-width:900px){
+html.tk .tk-stick{position:static!important}
+}
+@media print{#tkBar{display:none!important}}
