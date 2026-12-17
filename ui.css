@@ -17,9 +17,9 @@ html.tk .tktop>header,html.tk .iso-hide,html.tk header.tk-off,html.tk .zoombox,h
 html.tk .toolbar,html.tk .ribbon,html.tk .tk-tools{display:flex!important;flex-wrap:wrap!important;align-items:center;gap:6px 8px!important;padding:8px 16px!important;background:#fff;border:0!important;border-bottom:1px solid #dedbd8!important;box-shadow:none}
 html.tk .tk-stick{position:sticky!important;top:var(--tkt,0px)!important;z-index:30!important}
 html.tk .tktop{border:0!important}
-/* כפתורים – אדום */
-html.tk .btn,html.tk .rb,html.tk button:not(.x,.clr,.clr-x,.tt-clear-btn,.field-clear-btn,.del,.ov-x,.tab,.chip,.pk,.help,.helpbtn,.whybtn,.ibtn,.share-close,.mi,.t,.plan-view,.back,[role=tab]){background:#b8232f!important;border-color:#b8232f!important;color:#fff!important}
-html.tk .btn:hover:not(:disabled),html.tk .rb:hover:not(:disabled),html.tk button:not(.x,.clr,.clr-x,.tt-clear-btn,.field-clear-btn,.del,.ov-x,.tab,.chip,.pk,.help,.helpbtn,.whybtn,.ibtn,.share-close,.mi,.t,.plan-view,.back,[role=tab]):hover:not(:disabled){background:#97192a!important;border-color:#97192a!important}
+/* כפתורים – אדום רך (אדום טיקטין + 25% לבן) */
+html.tk .btn,html.tk .rb,html.tk button:not(.x,.clr,.clr-x,.tt-clear-btn,.field-clear-btn,.del,.ov-x,.tab,.chip,.pk,.help,.helpbtn,.whybtn,.ibtn,.share-close,.mi,.t,.plan-view,.back,[role=tab]){background:#d65863!important;border-color:#d65863!important;color:#fff!important}
+html.tk .btn:hover:not(:disabled),html.tk .rb:hover:not(:disabled),html.tk button:not(.x,.clr,.clr-x,.tt-clear-btn,.field-clear-btn,.del,.ov-x,.tab,.chip,.pk,.help,.helpbtn,.whybtn,.ibtn,.share-close,.mi,.t,.plan-view,.back,[role=tab]):hover:not(:disabled){background:#c8202f!important;border-color:#c8202f!important}
 html.tk .btn small,html.tk .rb small{color:#fff!important}
 html.tk button:disabled,html.tk .btn:disabled{opacity:.45}
 html.tk .btn svg,html.tk .rb svg{stroke:#fff!important}
@@ -38,12 +38,12 @@ html.tk .tkmenu .rb svg{stroke:#b8232f!important}
 html.tk .tkmenu .rb:hover{background:#fbeceb!important}
 /* בחירה בין אפשרויות: הנבחר אדום מלא, השאר לבן */
 html.tk :is(.seg,.catseg,nav.tabs) button:not(.on),html.tk .tab:not(.on){background:#fff!important;color:#1e2226!important;border-color:#d3bdbf!important}
-html.tk :is(.seg,.catseg,nav.tabs) button.on,html.tk .tab.on{background:#b8232f!important;color:#fff!important;border-color:#b8232f!important;box-shadow:none!important}
+html.tk :is(.seg,.catseg,nav.tabs) button.on,html.tk .tab.on{background:#d65863!important;color:#fff!important;border-color:#d65863!important;box-shadow:none!important}
 html.tk :is(.seg,.catseg,nav.tabs) button.on :is(small,b,span),html.tk .tab.on small{color:#fff!important}
-html.tk .seg label:has(input:checked){background:#b8232f!important;border-color:#b8232f!important;color:#fff!important}
+html.tk .seg label:has(input:checked){background:#d65863!important;border-color:#d65863!important;color:#fff!important}
 html.tk .seg label:has(input:checked) :is(small,span,b){color:#fff!important}
 html.tk .form .seg label:has(input:checked){background:none!important;border-color:transparent!important}
-html.tk .chip.hot,html.tk .chip.go{border-color:#b8232f!important;background:#b8232f!important;color:#fff!important}
+html.tk .chip.hot,html.tk .chip.go{border-color:#d65863!important;background:#d65863!important;color:#fff!important}
 html.tk .chip.hot b,html.tk .chip.go b{color:#fff!important}
 html.tk :is(input,select){accent-color:#b8232f}
 html.tk .card h2,html.tk .sec>h2{color:#1e2226}
