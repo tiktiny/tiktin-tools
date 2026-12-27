@@ -77,7 +77,7 @@ body.zoomed .tool{flex:none;max-height:none;min-height:58px}body.zoomed .tool p{
 </style>
 </head>
 <body>
-<header><div class="head"><img class="logo" src="tiktin-logo.png" alt="טיקטין תכנון חשמל" width="213" height="92"><div class="brand"><h1>אפליקציה ראשית</h1><p>כלי התכנון של משרד טיקטין · <span class="ver">גרסה V20 · 16.12.2026</span></p></div>
+<header><div class="head"><img class="logo" src="tiktin-logo.png" alt="טיקטין תכנון חשמל" width="213" height="92"><div class="brand"><h1>אפליקציה ראשית</h1><p>כלי התכנון של משרד טיקטין · <span class="ver">גרסה V21 · 27.12.2026</span></p></div>
 <a class="hlink" style="margin-inline-start:auto" href="programs.html" title="הורדת התוכנות של משרד טיקטין – תמיד הגרסה העדכנית">תוכנות</a><a class="hlink" style="margin-inline-start:8px" href="revit.html" title="הורדת התוספים של משרד טיקטין לרוויט – תמיד הגרסה העדכנית">תוספי רוויט</a><a class="hlink" style="margin-inline-start:8px" href="https://tiktiny.github.io/tiktin-forms/" target="_blank" rel="noopener" title="פתיחת תפריט הטפסים של משרד טיקטין בלשונית חדשה">טפסי משרד טיקטין</a>
 <div class="fz" role="group" aria-label="גודל התצוגה" title="שינוי גודל התצוגה של הדף הזה בלבד – הדפדפן לא מושפע">
 <button id="fzMinus" title="הקטנה">−</button><button id="fzVal" title="חזרה לגודל רגיל (100%)">100%</button><button id="fzPlus" title="הגדלה">+</button><button id="fzFit" title="הגודל הגדול ביותר שבו כל הכלים נכנסים במסך בלי גלילה">התאמה למסך</button><button id="fzKeep" class="keep" title="שמירת גודל התצוגה של הדף הזה במחשב הזה">שמירת גודל טופס במסך</button>
@@ -86,6 +86,7 @@ body.zoomed .tool{flex:none;max-height:none;min-height:58px}body.zoomed .tool p{
 <script>
 const OWNER='tiktiny', HUB='tiktin-tools';
 const initialApps=[
+ {repo:'details-es',url:'details.html',title:'פרטי חשמל – רוויט, אוטוקד ו־PDF',description:'בוחרים פרט ומורידים: עמדות שקעים תעשייתיות עם סמל, מקרא, הרכב וכבל מזין.',icon:'doc',img:'details/es-icon.svg'},
  {repo:'cable-sc',title:'כבלים, הארקה וזרמי קצר',description:'חישוב חתכי כבלים, גידי הארקה, מפל מתח וזרמי קצר.',icon:'cable'},
  {repo:'tiktin-generator-selector',title:'בחירת גנרטור',description:'בחירת גנרטור לפי הספק, מידות, חדר ופתחים.',icon:'generator'},
  {repo:'-tiktin-residential-connection-generator-calculator',title:'קביעת גדלי חיבורים וגנרטורים בבניני מגורים ועירוב שימושים',description:'ריכוז עומסי הפרויקט וקביעת גדלי חיבורי החשמל והגנרטורים.',icon:'building'},
@@ -108,7 +109,8 @@ const GROUPS=[
  {id:'proj',title:'חיבורים והנחיות לפרויקט',sub:'גדלי חיבורים ומסמך לאדריכל',repos:['-tiktin-residential-connection-generator-calculator','residential-guidelines'],col:1},
  {id:'feed',title:'כבלים, גנרטורים וטעינה',sub:'חישובים ובחירת ציוד',repos:['cable-sc','tiktin-generator-selector','ev-charging-boards','sprinkler-pump'],col:1},
  {id:'site',title:'אתר בנייה ולוחות',sub:'חשמל זמני ותו תקן',repos:['temp-conn','sii-panel-cert'],col:0},
- {id:'light',title:'תאורה',sub:'בדיקת חישובי תאורה',repos:['tiktin-lighting'],col:1}];
+ {id:'light',title:'תאורה',sub:'בדיקת חישובי תאורה',repos:['tiktin-lighting'],col:1},
+ {id:'details',title:'פרטים',sub:'רוויט, אוטוקד ו־PDF',repos:['details-es'],col:0}];
 const board=document.getElementById('tools');
 const EXT='<svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 3h4v4M13 3L7 9M11 9v4H3V5h4"/></svg>';
 function tool(app,no){const a=document.createElement('a');a.className='tool';a.href=app.url||`https://${OWNER}.github.io/${encodeURIComponent(app.repo)}/`;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',(no?no+' ':'')+app.title+' — פתיחה בלשונית חדשה');
